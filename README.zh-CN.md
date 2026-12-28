@@ -67,6 +67,6 @@ scripts/release.sh fail2ban
 
 最后一步会输出发布命令，以及 [Platypus 插件目录](https://github.com/WangYihang/Platypus/blob/main/docs/plugins/PUBLISHING.md)所需的条目，其中包含每个文件的 sha256。签名后不要再改动文件，因为签名也覆盖 `plugin.yaml`。
 
-## 他人的内容
+## 许可证
 
-`nvidia-gpu/testdata` 中的输出记录来自 [Telegraf](https://github.com/influxdata/telegraf)，遵循[它的 MIT 许可证](nvidia-gpu/testdata/LICENSE)。
+[Apache-2.0](LICENSE)。`nvidia-gpu/testdata` 中的输出记录来自 [Telegraf](https://github.com/influxdata/telegraf)，遵循[它的 MIT 许可证](nvidia-gpu/testdata/LICENSE)。

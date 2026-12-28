@@ -74,7 +74,7 @@ The last step prints the command that publishes the release, and the entry for t
 [directory of Platypus](https://github.com/WangYihang/Platypus/blob/main/docs/plugins/PUBLISHING.md) with every sha256.
 Do not change a file after signing: the signature covers `plugin.yaml` too.
 
-## Texts of others
+## Licence
 
-The recorded outputs in `nvidia-gpu/testdata` come from [Telegraf](https://github.com/influxdata/telegraf), under
+[Apache-2.0](LICENSE). The recorded outputs in `nvidia-gpu/testdata` come from [Telegraf](https://github.com/influxdata/telegraf), under
 [its MIT licence](nvidia-gpu/testdata/LICENSE).
