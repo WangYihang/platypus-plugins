@@ -18,11 +18,11 @@ translations:
   zh:
     name: NVIDIA 显卡
     description: |
-      每张 NVIDIA 显卡的使用率、显存、温度和功率，以及显卡上的进程和它们占用的显存。用 MIG 划分的显卡还会显示每个部分的显存。
+      每张 NVIDIA 显卡的使用率、显存、温度和功率，以及显卡上的进程及其占用的显存。用 MIG 划分的显卡还会显示每个部分的显存。
 
       信息来自 NVIDIA 驱动自带的 nvidia-smi，不会修改任何设置。
 
-      还没有在真实显卡上试过，是根据 nvidia-smi 的输出记录制作的。
+      尚未在实际的显卡上测试，目前根据 nvidia-smi 的输出记录开发和验证。
 
 runtime:
   type: wasm
