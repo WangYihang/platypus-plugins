@@ -66,5 +66,5 @@ resources:
 
 signature:
   algo: minisign-ed25519
-  key_id: REPLACE_WITH_YOUR_KEY_ID
+  key_id: C13E9979BBE3E31D
   sig_file: fail2ban.wasm.minisig
